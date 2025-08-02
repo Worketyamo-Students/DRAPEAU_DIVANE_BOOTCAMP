@@ -13,22 +13,29 @@
 
 .bleu{
     flex: 1;
-    background: #003082;
+    background: repeating-conic-gradient(#1a59b8 0 25%, #003082 25% 50%) ;
+    background-size: 5px 4px;
 }
 
 .blanc{
     flex: 1;
-    background: #fff;
+    background: repeating-conic-gradient(#dad9d9 0 25%, #fff 25% 50%) ;
+    background-size: 5px 4px;
 }
 
 .vert{
     flex: 1;
-    background: #289728;
+    background: ;
+     background: repeating-conic-gradient(#2c6b2c 0 25%, #289728 25% 50%) ;
+    background-size: 5px 4px;
 }
 
 .jaune{
     flex: 1;
     background-color: #FFCE00;
+    background: repeating-conic-gradient(#bb9e2b 0 25%, #FFCE00 25% 50%) ;
+    background-size: 5px 4px;
+    
 }
 
 .red{
@@ -39,6 +46,8 @@
 }
 .rouge{
      background-color: #D21034;
+    background: repeating-conic-gradient(#a51d36 0 25%, #D21034 25% 50%) ;
+    background-size: 5px 4px;
     width: 25%;
     height: 100vh;
     margin: -930px auto;

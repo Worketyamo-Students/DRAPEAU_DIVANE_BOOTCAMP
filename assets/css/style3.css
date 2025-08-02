@@ -10,7 +10,6 @@
 }
 
 .blanc{
-    background-color: #fff;
     width: 100vh;
     height: 100vh;
 
@@ -25,7 +24,8 @@
 
 }
 .rouge{
-    background-color: red;
+    background: repeating-conic-gradient(#972929 0 25%, red 25% 50%) ;
+    background-size: 5px 4px;
     width: 25%;
     height: 50%;
     border-radius: 500px;

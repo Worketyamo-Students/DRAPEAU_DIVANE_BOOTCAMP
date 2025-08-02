@@ -11,18 +11,22 @@
     flex-direction: column;
 }
 .blue{
-    background-color: #00A1DE ;
+    background: repeating-conic-gradient(#1f95aa 0 25%, #00A1DE 25% 50%) ;
+    background-size: 5px 4px;
     flex: 2;
 }
 .jaune{
-    background-color: #E5BE01;
+    background: repeating-conic-gradient(#c5c73e 0 25%, #E5BE01 25% 50%) ;
+    background-size: 5px 4px;
     flex: 1;
 }
 .vert{
-    background-color: #20603D;
+    background: repeating-conic-gradient(#1a971e 0 25%, #20603D 25% 50%) ;
+    background-size: 5px 4px;
     flex: 1;
 }
 .soleil{
+    
     display: flex;
     justify-content: right;
     align-items: right;

@@ -13,22 +13,52 @@
 .vert{
     flex: 1;
     height: 100vh;
-    background-color: #166c;
+    background: repeating-conic-gradient(#72b434 0 25%, #166c 25% 50%) ;
+    background-size: 9px 4px;
+    animation: animate 2s ease-in-out infinite;
+    animation-delay: calc(0.15s * var(--i))
 }
-
 .rouge{
     flex: 1;
     height: 100vh;
-    background-color: #CE1126;
+    background: repeating-conic-gradient(#f36947 0 25%, #CE1126 25% 50%) ;
+    background-size: 9px 4px;
+    animation: animate 2s ease-in-out infinite;
+    animation-delay: calc(0.15s * var(--i))
+    
 }
  .jaune{
     flex: 1;
     height: 100vh;
-    background-color: #FCD116;
+    /* background-color: ;#FCD116 */
+    background: repeating-conic-gradient(#9e892d 0 25%, #FCD116 25% 50%) ;
+    background-size: 9px 4px;
+    animation: animate 2s ease-in-out infinite;
+    animation-delay: calc(0.15s * var(--i))
+    
 }
 
 .etoile{
     display: flex;
     align-items: center;
     justify-content: center;
+    animation: animate 2s ease-in-out infinite;
+    animation-delay: calc(0.15s * var(--i))
 }
+
+@keyframes animate
+    {
+        0%
+        {
+            transform: translateY(0px);
+        }
+         20%
+        {
+            transform: translateY(-30px);
+        }
+         40%,100%
+        {
+            transform: translateY(0px);
+        }
+    }
+
