@@ -1,0 +1,45 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.centrafrique{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    flex-direction: column;
+}
+
+.bleu{
+    flex: 1;
+    background: #003082;
+}
+
+.blanc{
+    flex: 1;
+    background: #fff;
+}
+
+.vert{
+    flex: 1;
+    background: #289728;
+}
+
+.jaune{
+    flex: 1;
+    background-color: #FFCE00;
+}
+
+.red{
+   
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+}
+.rouge{
+     background-color: #D21034;
+    width: 25%;
+    height: 100vh;
+    margin: -930px auto;
+}

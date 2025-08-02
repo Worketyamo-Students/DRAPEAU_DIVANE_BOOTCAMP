@@ -1,0 +1,30 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.rwanda {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    flex-direction: column;
+}
+.blue{
+    background-color: #00A1DE ;
+    flex: 2;
+}
+.jaune{
+    background-color: #E5BE01;
+    flex: 1;
+}
+.vert{
+    background-color: #20603D;
+    flex: 1;
+}
+.soleil{
+    display: flex;
+    justify-content: right;
+    align-items: right;
+    padding: 40px;
+}

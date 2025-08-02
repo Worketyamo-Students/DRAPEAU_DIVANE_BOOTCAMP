@@ -1,0 +1,32 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.japon{
+    width: 100vw;
+    height: 100vh;
+}
+
+.blanc{
+    background-color: #fff;
+    width: 100vh;
+    height: 100vh;
+
+}
+
+.rond{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+
+}
+.rouge{
+    background-color: red;
+    width: 25%;
+    height: 50%;
+    border-radius: 500px;
+}
